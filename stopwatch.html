@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- Specifies the character encoding for the HTML document -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ensures proper scaling on mobile devices -->
+    <title>Document</title>
+    <link rel="stylesheet" href="stopwatch.css"> 
+</head>
+<body>
+
+    <h1 id="myH1">Stopwatch</h1>
+
+    <div id="container">
+        <div id="display">
+            00:00:00:00
+        </div>
+        <div id="controls">
+            <button id="startBtn" onclick="start()">Start</button> <!-- start function is called with start() on click -->
+            <button id="stopBtn" onclick="stop()">Stop</button> <!-- stop function is called stop() on click-->
+            <button id="resetBtn" onclick="reset()">Reset</button> <!-- reset function is called reset() on click-->
+        </div>
+    </div>
+
+    <script src="stopwatch.js"></script>
+</body>
+</html>
